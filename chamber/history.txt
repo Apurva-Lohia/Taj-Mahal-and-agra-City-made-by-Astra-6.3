@@ -1,0 +1,56 @@
+AGRA  /  1653
+Inside the Taj Mahal
+
+This film imagines a morning in 1653. The models and sound are modern reconstructions.
+The 35-second cut joins the original 480 picture frames to 360 new frames at 24 fps.
+The 15-second standalone scene starts immediately after the south portal close-up.
+
+WATCHING AND EDITING
+
+Keep the full MP4 with the matching Blender project. Watch film plays the finished
+grade and the packed 48 kHz stereo mix. The 3D scenes use their own local clocks.
+
+Workspace         Local frames      Full film frames
+Edit river          60–179                 1–120
+Edit gate           65–256               121–312
+Edit arch          313–480               313–480
+Edit turn          481–516               481–516
+Edit chamber       517–840               517–840
+
+THE UPPER CHAMBER
+
+Only Mumtaz Mahal's memorial occupies the centre. The burial itself lies below
+the room shown here. Shah Jahan was still alive in 1653. The pierced marble
+enclosure, installed in 1643, replaced an earlier screen of enamelled gold.
+The hanging lamp commissioned under Lord Curzon belongs to a later period.
+
+The main octagon spans about 17.68 m between opposite walls. The inner dome
+rises to about 24.4 m. The enclosure is modelled with 2.44 m sides.
+The floor pattern, octagonal enclosure, raised south opening, upper windows,
+carved flower vases and inlaid cenotaph follow published descriptions and plans.
+
+The passage linking the facade and hall, viewing angles, bronze fittings, carving
+patterns, dome relief, sunburst, stone colour and light are artistic interpretations.
+The lettering uses selected passages in modern typesetting. It is incomplete and
+does not duplicate the historical calligrapher's hand. The room is shown empty
+to keep the memorial and openwork visible. The film does not attempt to record
+a particular ceremony or reconstruct uncertain movable furnishings.
+
+INTERIOR REFERENCES
+
+Uttar Pradesh Tourism, The Taj Interiors
+https://www.tajmahal.gov.in/the-taj-interiors.aspx
+Uttar Pradesh Tourism, History of the Taj Mahal
+https://www.tajmahal.gov.in/history-of-the-taj-mahal.aspx
+Published section and plan, pp. 12–13
+https://www.ijsrp.org/research-paper-0917/ijsrp-p6935.pdf
+Historic architectural account
+https://www.rarebooksocietyofindia.org/book_archive/196174216674_10152939566256675.pdf#page=329
+Michael D. Calabria, The Language of the Taj Mahal, ch. 13, pp. 179–181
+https://www.bloomsbury.com/uk/language-of-the-taj-mahal-9780755637850/
+Quranic selections from chapters 2, 40, 41, 59 and 83
+https://quran.com/
+Amiri Quran, SIL Open Font License
+https://github.com/google/fonts/tree/main/ofl/amiriquran
+
+EXTERIOR REFERENCES

@@ -1,0 +1,25 @@
+AGRA  /  THE LIVING CITY
+A reconstruction of Taj Ganj around 1653
+
+Scene 5 lasts 20 seconds. The 55-second cut preserves the first 840 picture frames.
+Keep the Blender file and matching full MP4 together. The Watch film workspace plays
+the graded picture. The other workspaces hold the ungraded, editable scenes.
+
+Film frames     Native frames    Workspace
+841–912         841–912          Edit departure
+913–984          65–136          Edit terrace
+985–1200        985–1200         Edit bazaar
+1201–1320       1201–1320        Edit city
+
+Taj Ganj’s arcaded market, gate and caravanserai courtyards inform the shopfronts.
+The route is a montage. The terrace and bazaar are separated by the length of the garden.
+The merchants, visitors and goods are fictional. Textiles use anchored, animated
+deformation. The bullock, wagon, walking figures and pigeons use procedural animation.
+The city layout and extent of the distant neighbourhoods are interpretive, not a survey.
+The scene concentrates on the cloth, pottery and spice stalls. The distant fort, horse,
+elephant, potter, jeweller and stone carver are not featured in the camera views.
+The render logs and per-shot timings are saved in bazaar/queue.log.
+
+Architecture
+https://www.archnet.org/sites/1559
+https://www.tajmahal.gov.in/outlying-building.aspx

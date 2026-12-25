@@ -1,0 +1,26 @@
+AGRA 1653   /   THE THRESHOLD
+A twenty-second historical interpretation in three scenes
+
+The movie beside the Blender file is the graded cut. Keep both files together.
+Watch film opens the screening, with Space for playback and Ctrl Space for a larger preview.
+The Edit river, Edit gate and Edit arch workspaces hold the animated 3D scenes.
+Native river frames 60–179 correspond to film frames 1–120. Gate frames 65–256
+cover film frames 121–312. The terrace and inlay use the film clock, 313–480.
+The three standalone clips run for 5, 6 and 9 seconds.
+
+The garden, people, reconstructed marble reliefs, pattern and colours interpret
+the site. The south facade is a separate close study of the entrance.
+The inlay uses digital Arabic typesetting. It is not a facsimile of the historical
+letterforms. The text divisions at the corners are approximate.
+
+South portal study
+Archnet, Taj Mahal Complex
+https://www.archnet.org/sites/1559?media_content_id=50285
+Biswarup Ganguly, Southern Portal 3793, and Taj mahal door, Wikimedia Commons
+Michael D. Calabria, The Language of the Taj Mahal, pp. 77–79 and 105–106
+https://www.bloomsbury.com/uk/language-of-the-taj-mahal-9780755637850/
+Quran.com, Ya Sin 36:1–21 and Al-Takwir 81
+https://quran.com/36
+https://quran.com/81
+Amiri Quran by the Amiri Project, SIL Open Font License
+https://github.com/google/fonts/tree/main/ofl/amiriquran

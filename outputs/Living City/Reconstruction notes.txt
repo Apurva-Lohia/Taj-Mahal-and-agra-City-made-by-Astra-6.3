@@ -1,0 +1,276 @@
+AGRA  /  THE LIVING CITY
+A reconstruction of Taj Ganj around 1653
+
+Scene 5 lasts 20 seconds. The 55-second cut preserves the first 840 picture frames.
+Keep the Blender file and matching full MP4 together. The Watch film workspace plays
+the graded picture. The other workspaces hold the ungraded, editable scenes.
+
+Film frames     Native frames    Workspace
+841–912         841–912          Edit departure
+913–984          65–136          Edit terrace
+985–1200        985–1200         Edit bazaar
+1201–1320       1201–1320        Edit city
+
+Taj Ganj’s arcaded market, gate and caravanserai courtyards inform the shopfronts.
+The route is a montage. The terrace and bazaar are separated by the length of the garden.
+The merchants, visitors and goods are fictional. Textiles use anchored, animated
+deformation. The bullock, wagon, walking figures and pigeons use procedural animation.
+The city layout and extent of the distant neighbourhoods are interpretive, not a survey.
+The scene concentrates on the cloth, pottery and spice stalls. The distant fort, horse,
+elephant, potter, jeweller and stone carver are not featured in the camera views.
+The render logs and per-shot timings are saved in bazaar/queue.log.
+
+Architecture
+https://www.archnet.org/sites/1559
+https://www.tajmahal.gov.in/outlying-building.aspx
+# Taj Ganj cast
+
+The merchants and visitors are fictional. Their positions, gestures, faces
+and costume colours are an interpretation of a seventeenth-century market.
+They do not represent named historical people.
+
+## Portrait geometry
+
+Five textured GLBs from [Mint’s public-domain collection](https://mint.gg/free-3d-models/collection/male-heads)
+are supplied under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+The Blender script rescales them, adjusts their shaders and places them
+within custom head coverings. These are modern character assets.
+
+| Asset | Source |
+| --- | --- |
+| m1.glb | [South Asian Man Head](https://mint.gg/free-3d-models/south-asian-man-head) |
+| m2.glb | [Middle Eastern Man Head](https://mint.gg/free-3d-models/middle-eastern-man-head) |
+| m3.glb | [Old Man Head](https://mint.gg/free-3d-models/old-man-head) |
+| m4.glb | [Bearded Man Head](https://mint.gg/free-3d-models/bearded-man-head) |
+| m5.glb | [South Asian Woman Head](https://mint.gg/free-3d-models/south-asian-woman-head) |
+
+## Costume references
+
+The [seventeenth-century jama](https://www.metmuseum.org/art/collection/search/448247)
+and [patka](https://www.metmuseum.org/art/collection/search/448215) in the
+Metropolitan Museum of Art informed the wrap, sash and fitted trousers.
+Rekha Misra’s [Women in Mughal India](https://ocrdigitalfile.nvli.in/dlirepository/485/Women-In-ocr.pdf#page=130)
+guided the draped odhni. These are references for silhouettes and layering.
+The script generates the fabric, props, embroidery, gestures and walking
+cycles directly in Blender.
+AGRA, 1653    /    FROM THE MAUSOLEUM TO TAJ GANJ
+Audio credits for the 20-second city sequence and the complete 55-second film
+
+The soundscape is an artistic interpretation. The marble chamber gives
+way to birds and fountains on the terrace. In Taj Ganj, the sound of bells
+on the ox's harness passes on the left, followed by the wooden cart.
+Metalwork, fabric, dough and wood fire accompany the market crowd.
+The voices soften as the view rises above the streets.
+
+Modern field and foley recordings are edited for the period setting.
+The crowd includes a market recording from Mumbai. The movement,
+acoustic perspective and reverberation were created for this film.
+
+All field and foley recordings below were published on Freesound under
+the CC0 1.0 Universal public domain dedication.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+TAJ GANJ
+
+Mumbai - Market by Lenguaverde
+https://freesound.org/people/Lenguaverde/sounds/453005/
+
+G52-05-Ox Cart by craigsmith
+https://freesound.org/people/craigsmith/sounds/437078/
+
+Double small cowbells jingle by Sadiquecat
+https://freesound.org/people/Sadiquecat/sounds/851620/
+
+Metal Hammer on Metal by qubodup
+https://freesound.org/people/qubodup/sounds/182821/
+
+Kneading dough in metal pot by jb_stems
+https://freesound.org/people/jb_stems/sounds/612769/
+
+Fireplace wood crackling by Sadiquecat
+https://freesound.org/people/Sadiquecat/sounds/707262/
+
+THE CHAMBER, TERRACE AND GARDEN
+
+Soft bare footsteps on ceramic tiles by sturmankin
+https://freesound.org/people/sturmankin/sounds/272086/
+
+Cotton clothing by khenshom
+https://freesound.org/people/khenshom/sounds/481075/
+
+Morning birds in Kaithal, Haryana, by Audiobaaz911
+https://freesound.org/people/Audiobaaz911/sounds/690626/
+
+Park fountain by luisabal
+https://freesound.org/people/luisabal/sounds/663691/
+
+ADDITIONAL RECORDINGS IN THE CITY SEQUENCE AND FULL FILM
+
+River ripples by TRP
+https://freesound.org/people/TRP/sounds/577323/
+
+Wave wash by Alex_hears_things
+https://freesound.org/people/Alex_hears_things/sounds/352356/
+
+Wooden rowboat and oars by Fenodyrie
+https://freesound.org/people/Fenodyrie/sounds/588307/
+
+Riverside birds in Kerala by seventhsamurai
+https://freesound.org/people/seventhsamurai/sounds/332419/
+
+Leather soles on marble by ragamuffin
+https://freesound.org/people/ragamuffin/sounds/118985/
+
+Soft shoes on tile by sgcardinal
+https://freesound.org/people/sgcardinal/sounds/395075/
+
+Group conversation by craigsmith
+https://freesound.org/people/craigsmith/sounds/486172/
+
+Water in a basin by bassimat
+https://freesound.org/people/bassimat/sounds/863058/
+
+Leaves by AmberdeMeillon
+https://freesound.org/people/AmberdeMeillon/sounds/443065/
+
+Indian woodland ambience by seventhsamurai
+https://freesound.org/people/seventhsamurai/sounds/644989/
+
+CHAMBER ACOUSTICS
+
+Early reflections use the dimensions of the octagonal Blender model.
+The longer reverberation was synthesized and edited for the film.
+
+Uttar Pradesh Tourism, Architecture and The Taj Interiors
+https://www.tajmahal.gov.in/architecture.aspx
+https://www.tajmahal.gov.in/the-taj-interiors.aspx
+AGRA  /  1653
+Inside the Taj Mahal
+
+This film imagines a morning in 1653. The models and sound are modern reconstructions.
+The 35-second cut joins the original 480 picture frames to 360 new frames at 24 fps.
+The 15-second standalone scene starts immediately after the south portal close-up.
+
+WATCHING AND EDITING
+
+Keep the full MP4 with the matching Blender project. Watch film plays the finished
+grade and the packed 48 kHz stereo mix. The 3D scenes use their own local clocks.
+
+Workspace         Local frames      Full film frames
+Edit river          60–179                 1–120
+Edit gate           65–256               121–312
+Edit arch          313–480               313–480
+Edit turn          481–516               481–516
+Edit chamber       517–840               517–840
+
+THE UPPER CHAMBER
+
+Only Mumtaz Mahal's memorial occupies the centre. The burial itself lies below
+the room shown here. Shah Jahan was still alive in 1653. The pierced marble
+enclosure, installed in 1643, replaced an earlier screen of enamelled gold.
+The hanging lamp commissioned under Lord Curzon belongs to a later period.
+
+The main octagon spans about 17.68 m between opposite walls. The inner dome
+rises to about 24.4 m. The enclosure is modelled with 2.44 m sides.
+The floor pattern, octagonal enclosure, raised south opening, upper windows,
+carved flower vases and inlaid cenotaph follow published descriptions and plans.
+
+The passage linking the facade and hall, viewing angles, bronze fittings, carving
+patterns, dome relief, sunburst, stone colour and light are artistic interpretations.
+The lettering uses selected passages in modern typesetting. It is incomplete and
+does not duplicate the historical calligrapher's hand. The room is shown empty
+to keep the memorial and openwork visible. The film does not attempt to record
+a particular ceremony or reconstruct uncertain movable furnishings.
+
+INTERIOR REFERENCES
+
+Uttar Pradesh Tourism, The Taj Interiors
+https://www.tajmahal.gov.in/the-taj-interiors.aspx
+Uttar Pradesh Tourism, History of the Taj Mahal
+https://www.tajmahal.gov.in/history-of-the-taj-mahal.aspx
+Published section and plan, pp. 12–13
+https://www.ijsrp.org/research-paper-0917/ijsrp-p6935.pdf
+Historic architectural account
+https://www.rarebooksocietyofindia.org/book_archive/196174216674_10152939566256675.pdf#page=329
+Michael D. Calabria, The Language of the Taj Mahal, ch. 13, pp. 179–181
+https://www.bloomsbury.com/uk/language-of-the-taj-mahal-9780755637850/
+Quranic selections from chapters 2, 40, 41, 59 and 83
+https://quran.com/
+Amiri Quran, SIL Open Font License
+https://github.com/google/fonts/tree/main/ofl/amiriquran
+
+EXTERIOR REFERENCES
+
+South portal study
+Archnet, Taj Mahal Complex
+https://www.archnet.org/sites/1559?media_content_id=50285
+Biswarup Ganguly, Southern Portal 3793, and Taj mahal door, Wikimedia Commons
+Michael D. Calabria, The Language of the Taj Mahal, pp. 77–79 and 105–106
+https://www.bloomsbury.com/uk/language-of-the-taj-mahal-9780755637850/
+Quran.com, Ya Sin 36:1–21 and Al-Takwir 81
+https://quran.com/36
+https://quran.com/81
+Amiri Quran by the Amiri Project, SIL Open Font License
+https://github.com/google/fonts/tree/main/ofl/amiriquran
+AGRA, 1653    /    THROUGH THE DOORWAY
+Audio credits for the 15-second interior and 35-second film
+
+This is a sound design interpretation. The outdoor air, birds and
+fountain recede as the camera moves into the marble chamber. Early
+reflections draw on the dimensions of the octagonal model. The long
+reverberation is synthesized and edited for the film.
+
+Acoustic and architectural background
+Uttar Pradesh Tourism, Architecture and The Taj Interiors
+https://www.tajmahal.gov.in/architecture.aspx
+https://www.tajmahal.gov.in/the-taj-interiors.aspx
+
+Modern field and foley recordings on Freesound, all listed under the
+CC0 1.0 Universal public domain dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+THE DOORWAY AND OCTAGON
+
+Soft bare footsteps on ceramic tiles by sturmankin
+https://freesound.org/people/sturmankin/sounds/272086/
+
+Cotton clothing by khenshom
+https://freesound.org/people/khenshom/sounds/481075/
+
+Morning birds in Kaithal, Haryana, by Audiobaaz911
+https://freesound.org/people/Audiobaaz911/sounds/690626/
+
+Park fountain by luisabal
+https://freesound.org/people/luisabal/sounds/663691/
+
+ADDITIONAL RECORDINGS IN THE FULL FILM
+
+River ripples by TRP
+https://freesound.org/people/TRP/sounds/577323/
+
+Wave wash by Alex_hears_things
+https://freesound.org/people/Alex_hears_things/sounds/352356/
+
+Wooden rowboat and oars by Fenodyrie
+https://freesound.org/people/Fenodyrie/sounds/588307/
+
+Riverside birds in Kerala by seventhsamurai
+https://freesound.org/people/seventhsamurai/sounds/332419/
+
+Leather soles on marble by ragamuffin
+https://freesound.org/people/ragamuffin/sounds/118985/
+
+Soft shoes on tile by sgcardinal
+https://freesound.org/people/sgcardinal/sounds/395075/
+
+Group conversation by craigsmith
+https://freesound.org/people/craigsmith/sounds/486172/
+
+Water in a basin by bassimat
+https://freesound.org/people/bassimat/sounds/863058/
+
+Leaves by AmberdeMeillon
+https://freesound.org/people/AmberdeMeillon/sounds/443065/
+
+Indian woodland ambience by seventhsamurai
+https://freesound.org/people/seventhsamurai/sounds/644989/
